@@ -1,0 +1,32 @@
+{
+  "domain": "galatians62.com",
+  "charityName": "Galatians 62",
+  "websiteSituation": "New charity domain name and new charity website",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "GoDaddy",
+  "requesterGitHubUsername": "clarkemoyer",
+  "technicalPocGitHubUsername": "",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "support@galatians62.com",
+    "phone": "8038206076",
+    "address": "Fayetteville, NC",
+    "ein": "83-3315573",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://app.candid.org/profile/9765501/galatians-62-83-3315573",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/9765501/galatians-62-83-3315573",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/62galatians",
+      "linkedin: https://www.linkedin.com/company/galatians-6-2"
+    ],
+    "mission": "Serving neighbors experiencing unsheltered homelessness and economic hardship in Fayetteville, North Carolina.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [
+    "April Frazier | Founder and CEO | https://www.linkedin.com/in/april-frazier-39615b21/"
+  ],
+  "generatedUtc": "2026-12-18T03:55:52.5143595Z",
+  "pendingFields": ["donationUrl", "volunteerUrl"],
+  "pendingRendered": true
+}

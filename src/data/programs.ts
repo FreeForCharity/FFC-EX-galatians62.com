@@ -10,7 +10,18 @@ export type Program = {
 
 // Empty in the template: the site build (701) and the refill run (708) write
 // the charity's programs from its application.
-export const programs: Program[] = []
+export const programs: Program[] = [
+  {
+    title: 'Mobile Outreach',
+    description:
+      'We take food, toiletries, clothing, and other essential items directly into unsheltered homeless communities.',
+  },
+  {
+    title: 'Veteran 2 Veteran',
+    description:
+      'Peer support from fellow veterans for veterans transitioning out of homelessness into independent living.',
+  },
+]
 
 /** Programs with a title; the section and its nav link key off this list. */
 export const configuredPrograms: Program[] = programs.filter(
