@@ -9,6 +9,7 @@ import {
   publishedCityState,
   eventsFacebookPageUrl,
   donationEmbedUrl,
+  paypalDonateHref,
   isPending,
   PENDING_TEXT,
   type PendingField,
@@ -201,6 +202,28 @@ describe("the supporting organization's integrations render only on its own site
   it("hides the Events Facebook link when a charity has none, rather than use the supporter's", () => {
     asCharitySite({ social: [{ label: 'X', href: 'https://x.com/riverbend-test' }] })
     expect(eventsFacebookPageUrl()).toBe('')
+  })
+})
+
+describe('paypalDonateHref', () => {
+  afterEach(restoreSiteConfig)
+
+  it("returns a charity's https PayPal donate link, trimmed", () => {
+    asCharitySite({ paypalDonationUrl: ' https://www.paypal.com/donate/?hosted_button_id=TEST ' })
+    expect(paypalDonateHref()).toBe('https://www.paypal.com/donate/?hosted_button_id=TEST')
+  })
+
+  it('hides the button when the link is empty or not https', () => {
+    asCharitySite({ paypalDonationUrl: '' })
+    expect(paypalDonateHref()).toBeNull()
+    asCharitySite({ paypalDonationUrl: 'http://www.paypal.com/donate/?hosted_button_id=TEST' })
+    expect(paypalDonateHref()).toBeNull()
+  })
+
+  it("never shows one on the supporting organization's own site", () => {
+    asSupporterSite()
+    siteConfig.paypalDonationUrl = 'https://www.paypal.com/donate/?hosted_button_id=TEST'
+    expect(paypalDonateHref()).toBeNull()
   })
 })
 

@@ -7,6 +7,7 @@ import {
   donationEmbedUrl,
   isPending,
   isSupportingOrgSite,
+  paypalDonateHref,
   siteConfig,
 } from '@/lib/site.config'
 
@@ -30,6 +31,7 @@ const Index = () => {
   // a charity's site links to its own donation page, else emails the charity.
   const embedUrl = donationEmbedUrl()
   const donateLink = donateHref()
+  const paypalLink = paypalDonateHref()
   // The email fallback needs an address to write to: with no donation URL and
   // no contact email (e.g. both pending) there is no link to offer at all.
   const hasDonateLink = /^https:/i.test(donateLink) || siteConfig.contactEmail.trim() !== ''
@@ -105,6 +107,16 @@ const Index = () => {
                   Donate to {siteConfig.name}
                 </a>
               )
+            )}
+            {!embedUrl && !donationPending && paypalLink && (
+              <a
+                href={paypalLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-[27px] flex items-center justify-center px-[32px] py-[18px] text-[#2A6682] bg-white border-2 border-[#2A6682] text-[1.25rem] font-[400] lato-font"
+              >
+                Donate with PayPal
+              </a>
             )}
             {/* The charity's donation page is still to come: say so, as plain
                 text, next to the email fallback (see PendingField). */}
