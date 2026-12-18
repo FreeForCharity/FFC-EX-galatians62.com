@@ -20,13 +20,13 @@
       "linkedin: https://www.linkedin.com/company/galatians-6-2"
     ],
     "mission": "Serving neighbors experiencing unsheltered homelessness and economic hardship in Fayetteville, North Carolina.",
-    "donationUrl": "",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/bless-somebody-else",
     "volunteerUrl": ""
   },
   "leadership": [
     "April Frazier | Founder and CEO | https://www.linkedin.com/in/april-frazier-39615b21/"
   ],
   "generatedUtc": "2026-12-18T03:55:52.5143595Z",
-  "pendingFields": ["donationUrl", "volunteerUrl"],
+  "pendingFields": ["volunteerUrl"],
   "pendingRendered": true
 }

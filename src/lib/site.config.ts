@@ -257,7 +257,7 @@ export const siteConfig: SiteConfig = {
   mission:
     'Serving neighbors experiencing unsheltered homelessness and economic hardship in Fayetteville, North Carolina.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: '',
+  donationUrl: 'https://www.zeffy.com/en-US/donation-form/bless-somebody-else',
   volunteerUrl: '',
   description:
     'Galatians 6:2 is a Fayetteville, North Carolina nonprofit serving neighbors experiencing unsheltered homelessness and economic hardship. Through our mobile outreach program, we take food, toiletries, clothing, and other essential items directly into unsheltered homeless communities. Our Veteran 2 Veteran program supports veterans transitioning out of homelessness into independent living, offering peer support from fellow veterans who have walked the same road.',
@@ -318,7 +318,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl'],
+  pending: ['volunteerUrl'],
 }
 
 /**
